@@ -11,9 +11,9 @@ from telegram.ext import (
 
 TOKEN = os.getenv("BOT_TOKEN")
 
-SUPPORT_LINK = "https://t.me/USERNAME_SUPPORT"
+SUPPORT_LINK = "https://t.me/@mirasilia"
 VIP_LINK = "https://t.me/USERNAME_VIP"
-GROUP_LINK = "https://t.me/USERNAME_GROUP"
+GROUP_LINK = "https://https://t.me/mega888_malaysia1"
 
 web = Flask(__name__)
 
